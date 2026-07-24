@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ULTRON AI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0b0b0b;
+            color: white;
+            text-align: center;
+        }
+
+        .header {
+            padding: 25px;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        .chat {
+            margin: 20px auto;
+            max-width: 600px;
+            padding: 20px;
+        }
+
+        #output {
+            min-height: 200px;
+            background: #151515;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: left;
+            margin-bottom: 15px;
+        }
+
+        input {
+            width: 65%;
+            padding: 15px;
+            border-radius: 10px;
+            border: none;
+        }
+
+        button {
+            padding: 15px 20px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">🤖 ULTRON AI</div>
+
+<div class="chat">
+    <div id="output">
+        <b>ULTRON:</b> Hello, Creator! I am ready. ⚡
+    </div>
+
+    <input id="message" placeholder="Ask ULTRON something...">
+    <button onclick="askUltron()">Send</button>
+</div>
+
+<script>
+function askUltron() {
+    let message = document.getElementById("message").value;
+    let output = document.getElementById("output");
+
+    if (message.trim() === "") return;
+
+    output.innerHTML += "<br><br><b>You:</b> " + message;
+    output.innerHTML += "<br><b>ULTRON:</b> I received your message, Creator. My AI brain is coming soon! 🤖⚡";
+
+    document.getElementById("message").value = "";
+}
+</script>
+
+</body>
+</html>
